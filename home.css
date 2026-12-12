@@ -37,3 +37,4 @@ body.fx{--bg:#fff;--bg-2:#f3efe9;--accent:#5468ff;background:#fff;font-family:Mo
 .tile em{font-style:normal;max-width:calc(95*var(--u))}
 .showcase .tile[style*="--y:13.6"] span{box-sizing:border-box;padding-top:calc(96*var(--u))}.showcase .tile[style*="--y:586.4"] span{box-sizing:border-box;padding-bottom:calc(120*var(--u))}
 .showcase .tile[style*="--y:13.6"][style*="--w:125"] span{padding-top:calc(84*var(--u))}.showcase .tile[style*="--y:586.4"][style*="--w:125"] span{padding-bottom:calc(84*var(--u))}
+.fx .stats{margin-top:24px}@media(min-width:861px){.fx .hero{min-height:700px}}@media(max-width:860px){.fx .hero{padding-bottom:24px}}
