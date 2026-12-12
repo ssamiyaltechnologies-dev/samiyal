@@ -1,0 +1,39 @@
+body.fx{--bg:#fff;--bg-2:#f3efe9;--accent:#5468ff;background:#fff;font-family:Montserrat,system-ui,sans-serif}
+.fx h1,.fx .hero h1,.fx h2{font-family:'Playfair Display',Georgia,serif;font-weight:400;letter-spacing:0}
+.fx .hero{min-height:660px;padding:70px 6% 130px;background:#fff;overflow:hidden}
+.fx .hero::before,.fx .hero-glow,.fx .hero .eyebrow,.fx .hero-foot{display:none}
+.fx .hero-copy{max-width:38%}
+.fx .hero h1{font-size:clamp(40px,5vw,72px);line-height:1.15;margin:0 0 24px}
+.fx .hero h1 em{font-style:normal;color:inherit}
+.fx .button.light{background:#5468ff;border-color:#5468ff;color:#fff;border-radius:4px}
+.mosaic{position:absolute;right:0;top:0;width:54%;height:600px;background:#f1ece6;border-radius:90px 0 0 90px}
+.tile{position:absolute;width:var(--s);aspect-ratio:1;left:var(--x);top:var(--y);transform:rotate(45deg);overflow:hidden;border-radius:14%;border:8px solid #fff;background:var(--c);box-sizing:border-box}
+.tile span{position:absolute;inset:-21%;transform:rotate(-45deg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:#fff;font-weight:600;font-size:15px;background:var(--img) center/cover}
+.tile i{font-style:normal;font-size:56px;line-height:1}
+.tile:hover{filter:brightness(1.08)}
+.stats{position:relative;z-index:3;margin:-80px 6% 40px;display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border-radius:14px;box-shadow:0 10px 40px #0000001a;padding:24px 0}
+.stats div{padding:0 32px;border-left:1px solid #e5e5e5;color:#888;font-size:14px}
+.stats div:first-child{border:0}
+.stats b{display:block;font-size:44px;line-height:1.2;color:#ff9a56}
+@media(max-width:860px){.fx .hero{display:block;padding:48px 6% 110px}.fx .hero-copy{max-width:none}.mosaic{position:relative;width:100%;height:auto;aspect-ratio:1;margin-top:40px;border-radius:40px;overflow:hidden}.tile i{font-size:34px}.tile span{font-size:12px}.stats{grid-template-columns:1fr 1fr;gap:20px 0}.stats div{padding:0 20px}}
+.mosaic{top:50px;height:auto;aspect-ratio:4/3;container-type:inline-size;border-radius:60px 0 0 60px}
+.tile{--s:16.6cqw;width:var(--s);left:calc(var(--x) - var(--s)/2);top:calc(var(--y) - var(--s)/2);border-width:3px}
+.tile span{gap:2px;font-size:max(9px,1.5cqw);line-height:1.15;text-align:center}
+.tile i{font-size:4.2cqw}
+@media(max-width:860px){.mosaic{top:0;aspect-ratio:4/3;border-radius:24px}.tile span{font-size:0}.tile i{font-size:7cqw}}
+@media(min-width:861px){.mosaic{max-width:720px}}
+.showcase{position:absolute;right:0;top:20px;width:54%}
+.showcase .mosaic{--u:1px;position:relative;top:0;width:100%;max-width:none;aspect-ratio:auto;height:calc(600*var(--u));overflow-x:auto;overflow-y:hidden;container-type:normal;border-radius:90px 0 0 90px;scrollbar-width:thin}
+.track{position:relative;width:calc(3300*var(--u));height:100%}
+.showcase .tile{--s:calc(230*var(--u));left:calc(var(--x)*var(--u) - var(--s)/2);top:calc(var(--y)*var(--u) - var(--s)/2);border-width:6px}
+.showcase .tile span{font-size:calc(16*var(--u));gap:8px}
+.showcase .tile i{font-size:calc(52*var(--u))}
+.arrows{display:flex;gap:10px;justify-content:flex-end;padding:8px 24px 0}
+.arrows button{width:42px;height:42px;border-radius:50%;border:1px solid #ddd;background:#fff;color:#333;font-size:20px;cursor:pointer}
+@media(max-width:860px){.showcase{position:relative;top:0;width:100%;margin-top:32px}.showcase .mosaic{--u:.6px;border-radius:24px}.showcase .tile span{font-size:11px}}
+.showcase .track{width:calc(2675*var(--u))}.showcase .tile{--s:calc(var(--w)*var(--u))}
+.showcase .track{width:calc(1138*var(--u))}.showcase .tile{border:0;border-radius:10px}
+.showcase .tile[style*="--w:125"] i{font-size:calc(32*var(--u))}.showcase .tile[style*="--w:125"] span{font-size:calc(12.5*var(--u));gap:4px}.showcase .tile span{line-height:1.2;text-align:center;padding:0}.showcase .tile span{white-space:normal}.showcase .track{margin-left:calc(36*var(--u))}@media(max-width:860px){.showcase .mosaic{--u:.75px}.showcase .tile[style*="--w:125"] span{font-size:9.5px}}
+.tile em{font-style:normal;max-width:calc(95*var(--u))}
+.showcase .tile[style*="--y:13.6"] span{box-sizing:border-box;padding-top:calc(96*var(--u))}.showcase .tile[style*="--y:586.4"] span{box-sizing:border-box;padding-bottom:calc(120*var(--u))}
+.showcase .tile[style*="--y:13.6"][style*="--w:125"] span{padding-top:calc(84*var(--u))}.showcase .tile[style*="--y:586.4"][style*="--w:125"] span{padding-bottom:calc(84*var(--u))}
